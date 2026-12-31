@@ -1,0 +1,18 @@
+{
+  "brand_approved": true,
+  "human_approved": true,
+  "mod_id": "rustybiomes_xl",
+  "display_name": "RustyBiomes XL",
+  "original_id": "extrabiomes_xl",
+  "original_display_name": "RustyBiomes XL",
+  "human_approved_at": "2026-12-30",
+  "asset_status": "ready",
+  "standalone_repo": "https://github.com/JonathanLStoff/rustybiomes_xl",
+  "contributors": [
+    {
+      "name": "Jonathan Stoff",
+      "login": "JonathanLStoff",
+      "id": 94483749
+    }
+  ]
+}
