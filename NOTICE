@@ -1,0 +1,13 @@
+RustyBiomes XL is based on ExtrabiomesXL.
+
+Original mod: ExtrabiomesXL, https://github.com/ExtrabiomesXL/ExtrabiomesXL
+Authors: ScottKillen, MisterFiber and the ExtrabiomesXL Team
+Licence of the original: Creative Commons Attribution-ShareAlike 3.0 Unported,
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Taken from it: the scarecrow's model (hooks/src/scarecrow/model.rs), by ScottKillen
+and MisterFiber, rewritten in Rust with the same boxes. That model stays under
+CC BY-SA 3.0. The rest of this mod is under the GNU General Public License,
+version 3 (LICENSE.txt).
+
+The original's authors did not make this mod and do not support it.

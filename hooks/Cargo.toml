@@ -1,10 +1,10 @@
 [package]
 name = "rekkit-extrabiomes-xl-hooks"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 publish = false
 license = "GPL-3.0-only"
-authors = ["Jonathan Stoff (@JonathanLStoff)", "Rekkit Contributors"]
+authors = ["Jonathan Stoff (@JonathanLStoff)", "ScottKillen and MisterFiber (ExtrabiomesXL)", "Rekkit Contributors"]
 repository = "https://github.com/JonathanLStoff/rustybiomes_xl"
 
 [lib]

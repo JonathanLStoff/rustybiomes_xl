@@ -5,8 +5,10 @@ description = """
 
 New biomes for the Overworld, each with its own trees, plants and ground, plus the log turner and the scarecrow.
 
-## License
-- Written from gameplay behaviour; no upstream code or assets are used.
+## Original mod and licence
+- Original mod: [ExtrabiomesXL](https://github.com/ExtrabiomesXL/ExtrabiomesXL) by ScottKillen, MisterFiber and the ExtrabiomesXL Team, under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- The scarecrow's model is by ScottKillen and MisterFiber, from ExtrabiomesXL, and stays under CC BY-SA 3.0. It was rewritten in Rust with the same boxes.
+- The rest of this mod: GNU General Public License, version 3.
 """
-authors = ["Jonathan Stoff (@JonathanLStoff)", "Rekkit Contributors"]
+authors = ["Jonathan Stoff (@JonathanLStoff)", "ScottKillen and MisterFiber (ExtrabiomesXL)", "Rekkit Contributors"]
 license = "GPL-3.0-only"
