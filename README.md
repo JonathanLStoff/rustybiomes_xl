@@ -18,10 +18,6 @@ New biomes for the Overworld, each with its own trees, plants and ground, plus t
 
 Install `rustybiomes_xl` from the **Horizon Launcher** Mods browser or download the latest `.hmod` release from [Releases](https://github.com/JonathanLStoff/rustybiomes_xl/releases/latest) and place it in `horizon-native-mods/`.
 
-## Upstream Credit
-
-Based on **[ExtrabiomesXL](https://github.com/ExtrabiomesXL/ExtrabiomesXL)** by ScottKillen, MisterFiber and the ExtrabiomesXL Team, used under [CC-BY-SA-3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-
 ## Contributors
 
 - **Jonathan Stoff** ([@JonathanLStoff](https://github.com/JonathanLStoff))
