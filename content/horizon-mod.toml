@@ -1,6 +1,6 @@
 id = "rustybiomes_xl"
 name = "RustyBiomes XL"
-version = "0.1.1"
+version = "0.1.2"
 description = "RustyBiomes XL: 28 Overworld biomes with their trees, plants, red rock and a scarecrow."
 authors = ["Jonathan Stoff (@JonathanLStoff)", "ScottKillen and MisterFiber (ExtrabiomesXL)", "Rekkit Contributors"]
 api = "0.2"

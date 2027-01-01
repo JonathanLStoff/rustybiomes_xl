@@ -1,6 +1,6 @@
 [package]
 name = "rustybiomes_xl"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 authors = ["Jonathan Stoff (@JonathanLStoff)", "ScottKillen and MisterFiber (ExtrabiomesXL)", "Rekkit Contributors"]
 description = "RustyBiomes XL: Overworld biomes, trees, plants and red rock, written from gameplay behaviour."
