@@ -9,10 +9,12 @@ New biomes for the Overworld, each with its own trees, plants and ground, plus t
 
 ## Screenshots
 
-![01_overview_front](screenshots/01_overview_front.png)
-![02_overview_back](screenshots/02_overview_back.png)
-![03_blocks_section_1](screenshots/03_blocks_section_1.png)
-![04_blocks_section_2](screenshots/04_blocks_section_2.png)
+![Autumn woods](screenshots/01_autumn_woods.jpg)
+![Redwood forest](screenshots/02_redwood_forest.jpg)
+![Lush redwoods](screenshots/03_lush_redwoods.jpg)
+![Extreme jungle](screenshots/04_extreme_jungle.jpg)
+![Snow forest](screenshots/05_snow_forest.jpg)
+![Mountainous desert](screenshots/06_mountainous_desert.jpg)
 
 ## Installing
 
